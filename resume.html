@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Harish Chand Maurya | Accounts Executive</title>
+  <meta name="description" content="Official executive resume of Harish Chand Maurya, Accounts & Finance Professional.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* CV Page Specific Styles */
+    body.cv-page {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      font-family: 'Inter', sans-serif;
+      padding: 40px 0;
+      line-height: 1.5;
+    }
+    
+    body.dark-theme.cv-page {
+      background-color: #0B1220;
+    }
+
+    .cv-actions-bar {
+      max-width: 800px;
+      margin: 0 auto 24px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 16px;
+    }
+
+    .cv-paper {
+      background-color: #ffffff;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 50px 60px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+      border-radius: 8px;
+      border: 1px solid #E2E8F0;
+    }
+
+    body.dark-theme.cv-page .cv-paper {
+      background-color: #ffffff; /* keep paper white for print legibility even in web dark mode */
+      color: #0F172A !important;
+      border-color: #CBD5E1;
+    }
+
+    .cv-header {
+      border-bottom: 3px solid #0F172A;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .cv-name {
+      font-family: 'Poppins', sans-serif;
+      font-size: 26pt;
+      font-weight: 700;
+      color: #0F172A;
+      line-height: 1.1;
+    }
+
+    .cv-title {
+      font-size: 13pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1D4ED8;
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    .cv-meta {
+      text-align: right;
+      font-size: 9.5pt;
+      color: #475569;
+    }
+
+    .cv-meta p {
+      margin-bottom: 4px;
+    }
+
+    .cv-section {
+      margin-bottom: 24px;
+    }
+
+    .cv-section-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13pt;
+      font-weight: 700;
+      color: #0F172A;
+      border-bottom: 1px solid #E2E8F0;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .cv-summary {
+      font-size: 10pt;
+      color: #334155;
+      text-align: justify;
+    }
+
+    .cv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .cv-sub-section h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 10pt;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 8px;
+    }
+
+    .cv-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cv-pill {
+      border: 1px solid #E2E8F0;
+      border-radius: 4px;
+      padding: 3px 8px;
+      font-size: 8.5pt;
+      background-color: #F8FAFC;
+      color: #334155;
+    }
+
+    .cv-timeline-item {
+      margin-bottom: 18px;
+    }
+
+    .cv-timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-timeline-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 11pt;
+      color: #0F172A;
+    }
+
+    .cv-timeline-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9.5pt;
+      color: #1D4ED8;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    .cv-bullets {
+      list-style-type: disc;
+      margin-left: 20px;
+      font-size: 9.5pt;
+      color: #334155;
+    }
+
+    .cv-bullets li {
+      margin-bottom: 4px;
+    }
+
+    .cv-edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .cv-edu-item {
+      border: 1px solid #E2E8F0;
+      padding: 12px;
+      border-radius: 6px;
+      background-color: #F8FAFC;
+    }
+
+    .cv-edu-degree {
+      font-weight: 700;
+      font-size: 10.5pt;
+      color: #0F172A;
+    }
+
+    .cv-edu-details {
+      font-size: 9pt;
+      color: #475569;
+      margin-top: 4px;
+    }
+
+    /* Print settings */
+    @media print {
+      body.cv-page {
+        background-color: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      
+      .cv-actions-bar {
+        display: none !important;
+      }
+
+      .cv-paper {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body class="cv-page">
+
+  <!-- Interactive top bar (hidden on print) -->
+  <div class="cv-actions-bar">
+    <a href="index.html" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;">
+      <svg class="icon-svg" viewBox="0 0 24 24" style="width:16px; height:16px;"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+      <span>Back to Portfolio</span>
+    </a>
+    <button onclick="window.print()" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">
+      <svg class="icon-svg" viewBox="0 0 24 24" style="width:16px; height:16px;"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+      <span>Save as PDF / Print</span>
+    </button>
+  </div>
+
+  <!-- Printable A4 CV Paper -->
+  <div class="cv-paper">
+    <div class="cv-header">
+      <div>
+        <h1 class="cv-name">Harish Chand Maurya</h1>
+        <div class="cv-title">Accounts &amp; Finance Executive</div>
+      </div>
+      <div class="cv-meta">
+        <p><strong>Location:</strong> Rohini, Delhi, India</p>
+        <p><strong>Mobile:</strong> +91 8577093663 / 8860207144</p>
+        <p><strong>Email:</strong> hcmaurya563@gmail.com</p>
+        <p><strong>LinkedIn:</strong> linkedin.com/in/harish-chand-maurya</p>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">Professional Summary</h2>
+      <p class="cv-summary">
+        Experienced Accounts Executive with more than nine years of expertise in accounting, taxation, statutory compliance, financial reporting, payroll processing, GST, TDS, export documentation, audit coordination, banking documentation, and ERP-based accounting systems. Dedicated to maintaining financial accuracy, ensuring regulatory compliance, and supporting business growth through strong accounting practices.
+      </p>
+    </div>
+
+    <!-- Competencies -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">Core Competencies</h2>
+      <div class="cv-grid">
+        <div class="cv-sub-section">
+          <h3>Statutory &amp; Compliance</h3>
+          <div class="cv-pills">
+            <span class="cv-pill">GST Filing (1, 3B)</span>
+            <span class="cv-pill">GSTR-9/9C Reconciliation</span>
+            <span class="cv-pill">TDS &amp; TCS Calculations</span>
+            <span class="cv-pill">Forms 24Q, 26Q Returns</span>
+            <span class="cv-pill">ICEGATE &amp; DGFT Portals</span>
+            <span class="cv-pill">Statutory Audit Support</span>
+          </div>
+        </div>
+        <div class="cv-sub-section">
+          <h3>Accounting &amp; Operations</h3>
+          <div class="cv-pills">
+            <span class="cv-pill">Ledger &amp; Cash Book</span>
+            <span class="cv-pill">Bank Reconciliation (BRS)</span>
+            <span class="cv-pill">Accounts Payable/Receivable</span>
+            <span class="cv-pill">Vendor Reconciliations</span>
+            <span class="cv-pill">PF &amp; ESIC Calculations</span>
+            <span class="cv-pill">Stock Inventory Controls</span>
+          </div>
+        </div>
+        <div class="cv-sub-section">
+          <h3>Systems &amp; Software</h3>
+          <div class="cv-pills">
+            <span class="cv-pill">Tally ERP / Prime</span>
+            <span class="cv-pill">Busy Accounting ERP</span>
+            <span class="cv-pill">Advanced Microsoft Excel</span>
+            <span class="cv-pill">Google Sheets</span>
+            <span class="cv-pill">MS Office Suite</span>
+            <span class="cv-pill">PPT Presentations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">Professional Experience</h2>
+      
+      <!-- Nutex -->
+      <div class="cv-timeline-item">
+        <div class="cv-timeline-header">
+          <span>Accounts Executive</span>
+          <span>Oct 2022 – Present</span>
+        </div>
+        <div class="cv-timeline-sub">
+          <span>Nutex Apparel Limited</span>
+          <span>Delhi, India</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Manage complete daily accounting entries including sales, purchases, bank, cash, and general ledger operations.</li>
+          <li>Compile GST inputs, reconcile data with GSTR-2B credit statements, and file GSTR-1 and GSTR-3B returns.</li>
+          <li>Calculate TDS/TCS obligations, deposit monthly tax balances, and submit quarterly returns (Forms 24Q, 26Q).</li>
+          <li>Oversee export operations, shipping clearance documentation, bank eBRC coordination, and DGFT/ICEGATE listings.</li>
+          <li>Calculate monthly payroll lists, process PF/ESIC payments, and file statutory reports.</li>
+        </ul>
+      </div>
+
+      <!-- Jagannath -->
+      <div class="cv-timeline-item">
+        <div class="cv-timeline-header">
+          <span>Accounts Executive</span>
+          <span>Jan 2020 – Sep 2022</span>
+        </div>
+        <div class="cv-timeline-sub">
+          <span>Jagannath Sanitaryware Pvt. Ltd.</span>
+          <span>Delhi, India</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Administered AP/AR routines, coordinating supplier balances verification and processing trade payments.</li>
+          <li>Generated sales invoices under e-invoicing legislation and maintained aging debt ledgers.</li>
+          <li>Performed weekly Bank Reconciliation Statements (BRS) across multiple banking platforms.</li>
+          <li>Drafted trial balance accounts adjustments, asset depreciation records, and audit proof schedules.</li>
+        </ul>
+      </div>
+
+      <!-- JP Industries -->
+      <div class="cv-timeline-item">
+        <div class="cv-timeline-header">
+          <span>Accounts Assistant</span>
+          <span>Feb 2019 – Jan 2020</span>
+        </div>
+        <div class="cv-timeline-sub">
+          <span>JP Industries</span>
+          <span>Delhi, India</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Entered purchase, sale, receipt, and payment vouchers into Tally ERP database daily.</li>
+          <li>Supervised petty cash logs, verified invoices, and processed monthly reimbursement claims.</li>
+          <li>Supported GST compliance by cross-checking purchase summaries with GSTR-2A records.</li>
+        </ul>
+      </div>
+
+      <!-- CA Firm -->
+      <div class="cv-timeline-item">
+        <div class="cv-timeline-header">
+          <span>Accounts Assistant</span>
+          <span>Jan 2017 – Dec 2019</span>
+        </div>
+        <div class="cv-timeline-sub">
+          <span>S.K Jain &amp; Co. (CA Firm)</span>
+          <span>Delhi, India</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Conducted book-keeping postings and ledger scrutinies for SME clients and sole traders.</li>
+          <li>Assisted audit teams by executing voucher verification and bank statement cross-matching.</li>
+          <li>Prepared primary tax calculation sheets for individual and partnership income tax returns.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">Education</h2>
+      <div class="cv-edu-grid">
+        <div class="cv-edu-item">
+          <div class="cv-edu-degree">Master of Commerce (M.Com)</div>
+          <div class="cv-edu-details">IGNOU University | Graduated 2020</div>
+        </div>
+        <div class="cv-edu-item">
+          <div class="cv-edu-degree">Bachelor of Commerce (B.Com)</div>
+          <div class="cv-edu-details">DDU University, Gorakhpur | Graduated 2015</div>
+        </div>
+        <div class="cv-edu-item">
+          <div class="cv-edu-degree">Senior Secondary (Class XII)</div>
+          <div class="cv-edu-details">UP Board | Completed 2012</div>
+        </div>
+        <div class="cv-edu-item">
+          <div class="cv-edu-degree">High School (Class X)</div>
+          <div class="cv-edu-details">UP Board | Completed 2010</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Achievements -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">Key Achievements</h2>
+      <ul class="cv-bullets">
+        <li>Successfully matched and reconciled over 5,000+ vendor ledger accounts, minimizing credit balance mismatch errors below 0.1%.</li>
+        <li>Filed 100+ tax returns (GSTR-1, 3B, GSTR-9) with 100% compliance records and zero statutory warnings.</li>
+        <li>Migrated legacy records systems into Busy ERP database structures, speeding up monthly accounts closing by 4 days.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    // Set theme on load based on main page settings
+    const currentTheme = localStorage.getItem('theme');
+    if (currentTheme === 'dark') {
+      document.body.classList.add('dark-theme');
+    }
+  </script>
+</body>
+</html>
